@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}My Django Site{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'main/css/style.css' %}">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="logo">MySite</div>
+        <nav class="nav">
+            <a href="/">Главная</a>
+            <a href="/home">Дом</a>
+            <a href="/catalog">Каталог</a>
+            <a href="/about">О нас</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    {% block content %}
+    {% endblock %}
+</main>
+
+<footer class="footer">
+    <p>© 2025 MySite. Все права защищены.</p>
+</footer>
+
+</body>
+</html>
